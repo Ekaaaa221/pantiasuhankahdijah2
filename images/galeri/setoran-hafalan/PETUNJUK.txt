@@ -1,0 +1,4 @@
+Folder foto kegiatan: Setoran Hafalan Al-Qur'an
+
+Simpan 1 sampai 3 foto di folder ini dengan nama foto-1.jpg, foto-2.jpg, dan foto-3.jpg.
+Lalu isi properti photos pada kegiatan setoran-hafalan di data/galeri.js dengan path foto yang tersedia.

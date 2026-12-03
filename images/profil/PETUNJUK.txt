@@ -1,0 +1,10 @@
+FOTO PROFIL LEMBAGA
+
+Foto utama yang sudah ada:
+kegiatan_panti.JPG
+
+Untuk menampilkan foto kedua yang berbeda pada kolase, tambahkan foto ke folder ini dengan nama:
+kegiatan_panti2.jpg
+
+Foto akan otomatis tampil pada bagian Profil Lembaga di website.
+Gunakan foto berorientasi lanskap agar tampil optimal.
