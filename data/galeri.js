@@ -6,8 +6,8 @@ window.GALLERY_ITEMS = [
         title: "Belajar Bersama & Bimbingan PR",
         category: "pendidikan",
         description: "Pendampingan akademik harian untuk memastikan prestasi sekolah.",
-        image: "images/profil/kegiatan_panti2.jpg",
-        photos: ["images/profil/kegiatan_panti2.jpg"],
+        image: "images/galeri/belajar-bersama/IMG_7744.jpg",
+        photos: ["images/galeri/belajar-bersama/IMG_7744.jpg"],
         icon: "fa-graduation-cap",
         gradient: "from-emerald-600 to-teal-800"
     },
@@ -18,7 +18,6 @@ window.GALLERY_ITEMS = [
         image: "images/galeri/setoran-hafalan/foto-1.jpg",
         photos: [
             "images/galeri/setoran-hafalan/foto-1.jpg",
-            "images/galeri/setoran-hafalan/foto-2.jpg",
             "images/galeri/setoran-hafalan/foto-3.jpg"
         ],
         icon: "fa-book-quran",
@@ -28,10 +27,10 @@ window.GALLERY_ITEMS = [
         title: "Kerja Bakti",
         category: "kebersamaan",
         description: "Kegiatan gotong royong membersihkan dan merapikan lingkungan panti untuk menumbuhkan kepedulian serta kebersamaan.",
-        image: "images/galeri/kerja-baktio/dwsdw.jpeg",
+        image: "images/galeri/kerja-baktio/kerjabakti.jpeg",
         photos: [
-            "images/galeri/kerja-baktio/dwsdw.jpeg",
             "images/galeri/kerja-baktio/kerjabakti.jpeg",
+            "images/galeri/kerja-baktio/dwsdw.jpeg",
             "images/galeri/kerja-baktio/WhatsApp Image 2026-12-02 at 16.50.03.jpeg"
         ],
         icon: "fa-broom",
@@ -81,12 +80,12 @@ window.GALLERY_ITEMS = [
         title: "Perayaan Idul Adha",
         category: "keagamaan",
         description: "Kegiatan menyambut Idul Adha bersama anak-anak, termasuk ibadah dan berbagi kebahagiaan.",
-        image: "images/galeri/Idul adha/1720536122742.jpg",
+        image: "images/galeri/Idul adha/1737356999725.jpg",
         photos: [
+            "images/galeri/Idul adha/1737356999725.jpg",
             "images/galeri/Idul adha/1720536122742.jpg",
             "images/galeri/Idul adha/1720536122765.jpg",
-            "images/galeri/Idul adha/1737356999709.jpg",
-            "images/galeri/Idul adha/1737356999725.jpg"
+            "images/galeri/Idul adha/1737356999709.jpg"
         ],
         icon: "fa-mosque",
         gradient: "from-emerald-700 to-teal-900"

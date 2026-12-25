@@ -3,113 +3,107 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#065f46">
+    <meta name="theme-color" content="#071A13">
     <title>Pengurus Panti | Panti Asuhan Khadijah II</title>
     <meta name="description" content="Momen kebersamaan pengurus dan anak-anak Panti Asuhan Khadijah II Surabaya.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="js/script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-        h1, h2, h3 { font-family: 'Lora', Georgia, serif; letter-spacing: -0.025em; }
-        .photo-card img { transition: transform .7s cubic-bezier(.2,.75,.25,1); }
-        .photo-card:hover img { transform: scale(1.035); }
-    </style>
-
-    <style>
-      :root { --kh-green:#075b45; --kh-green-deep:#064735; --kh-green-soft:#eaf4ef; --kh-ink:#1e293b; --kh-muted:#526174; --kh-paper:#f8faf9; --kh-line:#dce5df; --kh-warm:#c66a2b; }
-      body { background:var(--kh-paper) !important; color:var(--kh-ink) !important; }
-      header { background:rgba(255,255,255,.96) !important; }
-      main > section:first-child { background-color:var(--kh-paper) !important; }
-      .photo-card, main .rounded-3xl.border { background:#fff !important; border-color:var(--kh-line) !important; }
-      .text-emerald-800,.text-emerald-900 { color:var(--kh-green) !important; }
-      .bg-emerald-100 { background:var(--kh-green-soft) !important; }
-      .bg-amber-100 { background:#fff3e8 !important; color:#914514 !important; }
-      .bg-emerald-800 { background:var(--kh-green) !important; }
-      footer { background:var(--kh-paper) !important; }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="min-h-screen bg-[#FAF8F3] text-slate-800 antialiased">
-    <header class="sticky top-0 z-30 border-b border-emerald-900/10 bg-[#FAF8F3]/90 backdrop-blur-xl">
-        <div class="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-            <a href="index.html" class="group flex items-center gap-3" aria-label="Kembali ke beranda Panti Asuhan Khadijah II">
-                <img src="logo_panti.jpeg" alt="" class="h-11 w-11 rounded-2xl bg-white object-contain p-1 shadow-sm ring-1 ring-emerald-900/10">
+<body class="min-h-screen bg-[#F5F5F7] text-[#1D1D1F] antialiased">
+    <header class="apple-nav sticky top-0 z-30" id="navbar">
+        <div class="mx-auto flex h-14 max-w-7xl items-center justify-between px-4 sm:h-16 sm:px-6 lg:px-8">
+            <a href="index.html" class="group flex items-center gap-2.5" aria-label="Kembali ke beranda Panti Asuhan Khadijah II">
+                <img src="logo_panti.jpeg" alt="Logo Panti Asuhan Khadijah II" class="h-8 w-8 rounded-lg bg-white object-contain p-0.5 ring-1 ring-black/10 transition-transform duration-300 group-hover:scale-105 sm:h-9 sm:w-9">
                 <span class="leading-tight">
-                    <span class="block text-sm font-extrabold tracking-tight text-slate-900 sm:text-base">Panti Asuhan Khadijah II</span>
-                    <span class="mt-1 flex items-center gap-1 text-[11px] font-semibold text-emerald-800"><i class="fa-solid fa-location-dot"></i> Surabaya, Jawa Timur</span>
+                    <span class="block text-sm font-semibold tracking-tight text-[#1D1D1F]">Panti Asuhan Khadijah II</span>
+                    <span class="hidden text-[10px] font-medium text-[#6E6E73] sm:block">Surabaya, Jawa Timur</span>
                 </span>
             </a>
-            <a href="index.html" class="inline-flex items-center gap-2 rounded-full border border-emerald-900/15 bg-white/80 px-4 py-2.5 text-xs font-bold text-emerald-900 shadow-sm transition hover:-translate-y-0.5 hover:bg-white sm:text-sm">
-                <i class="fa-solid fa-arrow-left"></i><span class="hidden sm:inline">Kembali ke Beranda</span><span class="sm:hidden">Beranda</span>
+            <a href="index.html" class="btn-apple-secondary px-4 py-2 text-xs sm:text-sm">
+                <i class="fa-solid fa-arrow-left text-xs" aria-hidden="true"></i>
+                <span class="hidden sm:inline">Kembali ke Beranda</span>
+                <span class="sm:hidden">Beranda</span>
             </a>
         </div>
     </header>
 
     <main>
-        <section class="relative isolate overflow-hidden border-b border-emerald-900/10 bg-[radial-gradient(ellipse_at_top_left,_rgba(16,185,129,0.14),_transparent_45%),radial-gradient(ellipse_at_bottom_right,_rgba(245,158,11,0.12),_transparent_40%)]">
-            <div class="mx-auto max-w-7xl px-4 pb-12 pt-14 sm:px-6 sm:pb-16 sm:pt-20 lg:px-8 lg:pb-20">
-                <a href="index.html#tentang" class="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-800/10 bg-white/70 px-3.5 py-2 text-[11px] font-extrabold uppercase tracking-[.16em] text-emerald-800 shadow-sm">
-                    <span class="h-1.5 w-1.5 rounded-full bg-amber-500"></span> Tentang Panti
+        <section class="border-b border-black/5 bg-white">
+            <div class="mx-auto max-w-7xl px-4 pb-14 pt-16 sm:px-6 sm:pb-20 sm:pt-24 lg:px-8">
+                <a href="index.html#tentang" class="eyebrow mb-4 inline-flex rounded-full bg-[#0A5C44]/10 px-3.5 py-1.5">
+                    Tentang Panti
                 </a>
-                <div class="grid items-end gap-8 lg:grid-cols-[1fr_auto] lg:gap-12">
-                    <div class="max-w-3xl">
-                        <h1 class="text-4xl font-semibold leading-[1.12] text-slate-900 sm:text-5xl lg:text-6xl">Pengurus yang hadir dengan <span class="text-emerald-800">kepedulian.</span></h1>
-                        <p class="mt-5 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">Kenali momen kebersamaan para pengurus dan anak-anak Panti Asuhan Khadijah II.</p>
-                    </div>
+                <div class="max-w-3xl" data-reveal>
+                    <h1 class="display-heading text-4xl sm:text-5xl lg:text-6xl">Pengurus yang hadir dengan <span class="text-[#0A5C44]">kepedulian.</span></h1>
+                    <p class="lead-copy mt-4 max-w-2xl">Kenali momen kebersamaan para pengurus dan anak-anak Panti Asuhan Khadijah II.</p>
                 </div>
             </div>
         </section>
 
-        <section class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20" aria-labelledby="foto-title">
-            <div class="mb-8 flex flex-col gap-4 sm:mb-10 sm:flex-row sm:items-end sm:justify-between">
+        <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8" aria-labelledby="foto-title">
+            <div class="mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between" data-reveal>
                 <div>
-                    <p class="text-xs font-extrabold uppercase tracking-[.2em] text-emerald-800">Album Kebersamaan</p>
-                    <h2 id="foto-title" class="mt-2 text-3xl font-semibold text-slate-900 sm:text-4xl">Momen bersama pengurus dan anak-anak</h2>
+                    <p class="eyebrow">Album Kebersamaan</p>
+                    <h2 id="foto-title" class="display-heading mt-2 text-3xl sm:text-4xl">Momen bersama pengurus dan anak-anak</h2>
                 </div>
-                <p class="max-w-md text-sm leading-6 text-slate-500">Pilih foto untuk melihatnya lebih besar.</p>
+                <p class="max-w-md text-sm text-[#6E6E73]">Pilih foto untuk melihatnya lebih besar.</p>
             </div>
 
             <div class="grid gap-6 md:grid-cols-2 md:gap-8">
-                <button type="button" class="photo-card group overflow-hidden rounded-[1.75rem] border border-emerald-950/10 bg-white text-left shadow-[0_18px_50px_-28px_rgba(6,78,59,.35)] focus:outline-none focus:ring-4 focus:ring-emerald-700/20" onclick="showPhoto('foto_panti.jpg', 'Kebersamaan pengurus dan anak-anak Panti Asuhan Khadijah II')" aria-label="Perbesar foto kebersamaan pengurus dan anak-anak">
-                    <div class="relative aspect-[4/3] overflow-hidden bg-emerald-100 sm:aspect-[5/4]">
-                        <img src="foto_panti.jpg" alt="Pengurus dan anak-anak Panti Asuhan Khadijah II berfoto bersama" class="h-full w-full object-cover object-[center_68%]" loading="lazy">
-                        <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-emerald-900 shadow-lg transition group-hover:scale-110"><i class="fa-solid fa-expand"></i></span>
+                <button type="button" class="bento-white group overflow-hidden text-left focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#0A5C44]/25" onclick="showPhoto('foto_panti.jpg', 'Kebersamaan pengurus dan anak-anak Panti Asuhan Khadijah II')" aria-label="Perbesar foto kebersamaan pengurus dan anak-anak" data-reveal data-reveal-delay="1">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-[#EAECEF] sm:aspect-[5/4]">
+                        <img src="foto_panti.jpg" alt="Pengurus dan anak-anak Panti Asuhan Khadijah II berfoto bersama" class="h-full w-full object-cover object-[center_68%] transition-transform duration-700 ease-out group-hover:scale-[1.03]" loading="lazy">
+                        <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-[#1D1D1F] shadow-md backdrop-blur-md transition group-hover:scale-110"><i class="fa-solid fa-expand text-sm" aria-hidden="true"></i></span>
                     </div>
-                    <div class="p-5 sm:p-6"><h3 class="text-xl font-semibold text-slate-900">Kebersamaan pengurus dan anak-anak</h3><p class="mt-2 text-sm leading-6 text-slate-500">Momen kebersamaan di Panti Asuhan Khadijah II.</p></div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold text-[#1D1D1F]">Kebersamaan pengurus dan anak-anak</h3>
+                        <p class="mt-1.5 text-sm text-[#6E6E73]">Momen kebersamaan di Panti Asuhan Khadijah II.</p>
+                    </div>
                 </button>
 
-                <button type="button" class="photo-card group overflow-hidden rounded-[1.75rem] border border-emerald-950/10 bg-white text-left shadow-[0_18px_50px_-28px_rgba(6,78,59,.35)] focus:outline-none focus:ring-4 focus:ring-emerald-700/20" onclick="showPhoto('foto_panti/foto_panti2.jpg', 'Pengurus dan anak-anak Panti Asuhan Khadijah II berfoto di halaman panti')" aria-label="Perbesar foto rombongan di halaman panti">
-                    <div class="relative aspect-[4/3] overflow-hidden bg-emerald-100 sm:aspect-[5/4]">
-                        <img src="foto_panti/foto_panti2.jpg" alt="Pengurus dan anak-anak Panti Asuhan Khadijah II berfoto di halaman panti" class="h-full w-full object-cover object-[center_68%]" loading="lazy">
-                        <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/60 bg-white/90 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-emerald-900 shadow-sm backdrop-blur"><i class="fa-solid fa-house text-amber-500"></i> Momen Panti</span>
-                        <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-emerald-900 shadow-lg transition group-hover:scale-110"><i class="fa-solid fa-expand"></i></span>
+                <button type="button" class="bento-white group overflow-hidden text-left focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#0A5C44]/25" onclick="showPhoto('foto_panti/foto_panti2.jpg', 'Pengurus dan anak-anak Panti Asuhan Khadijah II berfoto di halaman panti')" aria-label="Perbesar foto rombongan di halaman panti" data-reveal data-reveal-delay="2">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-[#EAECEF] sm:aspect-[5/4]">
+                        <img src="foto_panti/foto_panti2.jpg" alt="Pengurus dan anak-anak Panti Asuhan Khadijah II berfoto di halaman panti" class="h-full w-full object-cover object-[center_68%] transition-transform duration-700 ease-out group-hover:scale-[1.03]" loading="lazy">
+                        <span class="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full border border-white/50 bg-white/90 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#1D1D1F] shadow-sm backdrop-blur-md"><i class="fa-solid fa-house text-[#0A5C44]" aria-hidden="true"></i> Momen Panti</span>
+                        <span class="absolute bottom-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-[#1D1D1F] shadow-md backdrop-blur-md transition group-hover:scale-110"><i class="fa-solid fa-expand text-sm" aria-hidden="true"></i></span>
                     </div>
-                    <div class="p-5 sm:p-6"><h3 class="text-xl font-semibold text-slate-900">Potret bersama di lingkungan panti</h3><p class="mt-2 text-sm leading-6 text-slate-500">Para pengurus dan anak-anak berkumpul di halaman panti.</p></div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-semibold text-[#1D1D1F]">Potret bersama di lingkungan panti</h3>
+                        <p class="mt-1.5 text-sm text-[#6E6E73]">Para pengurus dan anak-anak berkumpul di halaman panti.</p>
+                    </div>
                 </button>
             </div>
 
-            <div class="mt-10 rounded-3xl border border-emerald-900/10 bg-white/70 p-5 sm:mt-14 sm:flex sm:items-center sm:justify-between sm:gap-8 sm:p-7">
+            <div class="bento-white mt-12 flex flex-col justify-between gap-6 p-6 sm:flex-row sm:items-center sm:p-8" data-reveal>
                 <div class="flex items-start gap-4">
-                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-amber-100 text-amber-700"><i class="fa-solid fa-camera"></i></span>
-                    <div><h3 class="text-base font-bold text-slate-900">Album kegiatan panti</h3><p class="mt-1 text-sm leading-6 text-slate-500">Halaman ini dapat dilengkapi dengan potret pengurus dan momen kebersamaan lainnya.</p></div>
+                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#0A5C44]/10 text-[#0A5C44]"><i class="fa-solid fa-camera" aria-hidden="true"></i></span>
+                    <div>
+                        <h3 class="text-base font-semibold text-[#1D1D1F]">Album kegiatan panti</h3>
+                        <p class="mt-1 text-sm text-[#6E6E73]">Halaman ini dapat dilengkapi dengan potret pengurus dan momen kebersamaan lainnya.</p>
+                    </div>
                 </div>
-                <a href="index.html#kontak" class="mt-4 inline-flex shrink-0 items-center gap-2 rounded-full bg-emerald-800 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-emerald-900/15 transition hover:-translate-y-0.5 hover:bg-emerald-900 sm:mt-0">Hubungi Panti <i class="fa-solid fa-arrow-right text-xs"></i></a>
+                <a href="index.html#kontak" class="btn-apple-primary px-6 py-3 text-sm shrink-0">
+                    Hubungi Panti <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+                </a>
             </div>
         </section>
     </main>
 
-    <footer class="border-t border-emerald-900/10 bg-white/70">
-        <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-7 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-            <span>© Panti Asuhan Khadijah II · Surabaya</span>
-            <a href="index.html" class="font-bold text-emerald-800 hover:text-emerald-950">Kembali ke halaman utama <i class="fa-solid fa-arrow-right ml-1"></i></a>
+    <footer class="border-t border-black/5 bg-white">
+        <div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-7 text-xs text-[#6E6E73] sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+            <span>&copy; 2026 Panti Asuhan Khadijah II · Surabaya</span>
+            <a href="index.html" class="font-semibold text-[#0A5C44] hover:underline">Kembali ke halaman utama <i class="fa-solid fa-arrow-right ml-1" aria-hidden="true"></i></a>
         </div>
     </footer>
 
-    <dialog id="photo-dialog" class="m-auto max-h-[92vh] w-[min(96vw,1200px)] overflow-hidden rounded-3xl border border-white/20 bg-slate-950/95 p-2 text-white shadow-2xl backdrop:bg-slate-950/80 backdrop:backdrop-blur-sm">
+    <dialog id="photo-dialog" class="structure-photo-dialog m-auto max-h-[92vh] w-[min(96vw,1200px)] overflow-hidden rounded-3xl border border-white/20 bg-black/90 p-3 text-white shadow-2xl">
         <div class="relative flex max-h-[88vh] flex-col items-center justify-center">
-            <button type="button" onclick="document.getElementById('photo-dialog').close()" class="absolute right-3 top-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-black/60 text-white transition hover:bg-black" aria-label="Tutup foto"><i class="fa-solid fa-xmark"></i></button>
+            <button type="button" onclick="document.getElementById('photo-dialog').close()" class="absolute right-3 top-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-md transition hover:bg-white/25" aria-label="Tutup foto"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
             <img id="dialog-photo" src="" alt="" class="max-h-[78vh] max-w-full rounded-2xl object-contain">
             <p id="dialog-caption" class="px-4 py-3 text-center text-sm font-medium text-white/85"></p>
         </div>
